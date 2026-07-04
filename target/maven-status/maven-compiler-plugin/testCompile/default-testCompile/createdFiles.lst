@@ -1,0 +1,5 @@
+com\ratelimiter\srtcm\SingleRateThreeColorMarkerTest$MutableClock.class
+com\ratelimiter\srtcm\SingleRateThreeColorMarkerTest$OracleTests.class
+com\ratelimiter\srtcm\SingleRateThreeColorMarkerTest.class
+com\ratelimiter\srtcm\SingleRateThreeColorMarkerTest$EdgeCaseTests.class
+com\ratelimiter\srtcm\SingleRateThreeColorMarkerTest$ColorAwareTests.class
